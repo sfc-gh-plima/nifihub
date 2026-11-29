@@ -11,8 +11,8 @@ deployments:
     comment: "Demo deployment for Postgres CDC"
     runtimes:
       - name: MY_POSTGRES_RUNTIME
-        database: OPENFLOW
-        schema: OPENFLOW
+        database: OPENFLOW_DB
+        schema: OPENFLOW_SCHEMA
         node_type: MEDIUM
         min_nodes: 1
         max_nodes: 1
