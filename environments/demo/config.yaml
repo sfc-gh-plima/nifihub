@@ -7,7 +7,7 @@ account:
 deployments:
   - name: NIFIHUB_DEMO_DEPLOYMENT
     deployment_type: SNOWFLAKE
-    display_name: "NiFi Hub Demo Deployment"
+    display_name: "NiFiHub Demo Deployment"
     comment: "Demo deployment for Postgres CDC"
     runtimes:
       - name: MY_POSTGRES_RUNTIME
